@@ -547,6 +547,6 @@ frnog.png
 
 paired.svg
   organisation : PAIR(ED)
-  source       : https://pairedsummit.org/favicon.svg (le SVG annonce avec la demande d'ajout n'a pas ete recu ; pictogramme du site utilise a la place)
-  traitement   : vectoriel (viewBox 0 0 64 64), attributs width/height retires  (341 o)
-  choix        : seule variante disponible ; a remplacer par le SVG officiel s'il differe
+  source       : SVG transmis avec la demande d'ajout (paired_logo.svg, pas de dossier fourni)
+  traitement   : vectoriel (viewBox 0 0 885 222), attributs width/height retires  (2874 o)
+  choix        : logo officiel avec le nom, en remplacement du pictogramme du site utilise provisoirement
