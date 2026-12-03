@@ -538,3 +538,15 @@ golang-franca.png
   source       : image transmise avec la demande d'ajout (JPEG 1964x400, pas de dossier fourni)
   traitement   : 1964x400 RGB, recadre sur le logo (60,102)-(1934,332) -> 260x32, palette 128 couleurs  (4.5 Ko)
   choix        : seule variante ; fond blanc compatible avec la plaque
+
+frnog.png
+  organisation : FRnOG
+  source       : https://www.frnog.org/images/logo-frnog.png (URL transmise avec la demande d'ajout, pas de dossier fourni)
+  traitement   : 607x356 RGB, recadre sur le logo (42,29)-(573,318) -> 132x72, palette 128 couleurs  (3.9 Ko)
+  choix        : seule variante ; fond blanc compatible avec la plaque
+
+paired.svg
+  organisation : PAIR(ED)
+  source       : SVG transmis avec la demande d'ajout (paired_logo.svg, pas de dossier fourni)
+  traitement   : vectoriel (viewBox 0 0 885 222), attributs width/height retires  (2874 o)
+  choix        : logo officiel avec le nom, en remplacement du pictogramme du site utilise provisoirement
