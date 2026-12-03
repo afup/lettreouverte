@@ -1,17 +1,19 @@
 name: Vérification des signataires
 
-# `pull_request_target` et non `pull_request` : le dépôt est public, les ajouts de
-# signataires arriveront donc majoritairement depuis des forks. Sur `pull_request`,
-# le GITHUB_TOKEN d'une PR issue d'un fork est en lecture seule et le commentaire
-# ne pourrait pas être publié — exactement le cas que ce job doit couvrir.
+# `pull_request` et non `pull_request_target` : depuis le 2 décembre 2026, GitHub
+# bloque par défaut `pull_request_target` sur les dépôts publics, et le job échouait
+# au démarrage (« startup failure ») sans rien vérifier.
 #
-# Le risque habituel de `pull_request_target` est d'exécuter du code venant de la PR
-# avec un token privilégié. Ce n'est pas le cas ici : on checkout la base, le script
-# de vérification vient donc de la branche cible (donc revu et fusionné), et le
-# contenu de la PR n'est jamais qu'une donnée lue via `git show`. Aucune étape
+# Conséquence pour les PR issues d'un fork : leur GITHUB_TOKEN est en lecture seule,
+# le commentaire ne peut donc pas être publié. L'étape de publication est non
+# bloquante et la checklist reste consultable dans le résumé du job. Pour les PR
+# ouvertes depuis une branche du dépôt, le commentaire est publié comme avant.
+#
+# Le script de vérification vient toujours de la branche cible (checkout de la base),
+# et le contenu de la PR n'est jamais qu'une donnée lue via `git show`. Aucune étape
 # n'installe de dépendance ni n'exécute quoi que ce soit provenant de la PR.
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize, reopened]
 
 permissions:
@@ -75,8 +77,9 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Publier la checklist en commentaire
-        # Le job doit rester non bloquant : si la publication échoue, la checklist
-        # reste consultable dans le résumé du job.
+        # Le job doit rester non bloquant : si la publication échoue (cas d'une PR
+        # issue d'un fork, dont le token est en lecture seule), la checklist reste
+        # consultable dans le résumé du job.
         continue-on-error: true
         if: steps.checklist.outputs.nouveau_signataire == 'true'
         env:
