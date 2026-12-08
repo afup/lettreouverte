@@ -550,3 +550,9 @@ paired.svg
   source       : SVG transmis avec la demande d'ajout (paired_logo.svg, pas de dossier fourni)
   traitement   : vectoriel (viewBox 0 0 885 222), attributs width/height retires  (2874 o)
   choix        : logo officiel avec le nom, en remplacement du pictogramme du site utilise provisoirement
+
+paris-video-tech.svg
+  organisation : Paris Video Tech
+  source       : SVG transmis apres la demande d'ajout (parisVideoTech_logoCarre.svg, pas de dossier fourni)
+  traitement   : vectoriel (viewBox 0 0 143.34207 143.34207), metadonnees Inkscape et attributs width/height retires  (3.5 Ko)
+  choix        : logo carre plutot que le logotype « pour fond clair » (14:1, illisible a la taille de la plaque) ; variante « pour fond sombre » ecartee, la plaque etant blanche
