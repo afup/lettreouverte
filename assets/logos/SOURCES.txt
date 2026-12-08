@@ -550,3 +550,9 @@ paired.svg
   source       : SVG transmis avec la demande d'ajout (paired_logo.svg, pas de dossier fourni)
   traitement   : vectoriel (viewBox 0 0 885 222), attributs width/height retires  (2874 o)
   choix        : logo officiel avec le nom, en remplacement du pictogramme du site utilise provisoirement
+
+paris-video-tech.svg
+  organisation : Paris Video Tech
+  source       : https://www.parisvideotech.com/images/logo2026.svg (logo de l'en-tete du site transmis avec la demande d'ajout, pas de dossier fourni)
+  traitement   : vectoriel (viewBox 0 0 276.48947 19.317263), metadonnees Inkscape et attributs width/height retires  (12.1 Ko)
+  choix        : logo complet « pour fond clair » plutot que le pictogramme du favicon ; tres allonge (14:1), donc petit dans la plaque
