@@ -556,3 +556,15 @@ paris-video-tech.svg
   source       : SVG transmis apres la demande d'ajout (parisVideoTech_logoCarre.svg, pas de dossier fourni)
   traitement   : vectoriel (viewBox 0 0 143.34207 143.34207), metadonnees Inkscape et attributs width/height retires  (3.5 Ko)
   choix        : logo carre plutot que le logotype « pour fond clair » (14:1, illisible a la taille de la plaque) ; variante « pour fond sombre » ecartee, la plaque etant blanche
+
+apitime.png
+  organisation : APItime
+  source       : piece jointe de la demande d'ajout (APItime_par_naoplay_logo_black.png)
+  traitement   : 1988x1046 RGBA, recadre sur le mot « APItime » (119,179)-(1871,718) -> 234x72, aplati sur blanc, palette 128 couleurs  (3.3 Ko)
+  choix        : version noire sans la mention « par naoplay », comme convenu avec l'organisation ; la version sans mention transmise (APItime_logo.png, meme dessin) est blanche, donc invisible sur la plaque
+
+frnix.png
+  organisation : FRNIX
+  source       : LOGOS - lettre ouverte/FRNIX/logo-horizontal.png
+  traitement   : 278x93 RGB, recadre sur le logo (0,0)-(277,93) -> 214x72, palette 128 couleurs  (6.0 Ko)
+  choix        : seule variante ; fond blanc compatible avec la plaque
